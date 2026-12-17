@@ -32,6 +32,10 @@ requirements:
     - tqdm
     - plac
     - netcdf4
+    - fsspec
+    - h5netcdf
+    - h5py
+    - scipy
 
 test:
   imports:
