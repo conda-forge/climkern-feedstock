@@ -1,5 +1,5 @@
 {% set name = "climkern" %}
-{% set version = "1.2.1" %}
+{% set version = "1.3.0" %}
 
 {% set python_min = "3.10" %}
 
@@ -8,8 +8,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/climkern-{{ version }}.tar.gz
-  sha256: 40eb76a1ab92254812b80d81ec8ee993417d087efefbdfb6e15242907ffa2b17
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/climkern-{{ version }}.tar.gz
+  sha256: 847dc331141a325fdb6b308db26a0ba4fe5c3121613b6d29421de10f92147e5c
 
 build:
   noarch: python
@@ -32,6 +32,10 @@ requirements:
     - tqdm
     - plac
     - netcdf4
+    - fsspec
+    - h5netcdf
+    - h5py
+    - scipy
 
 test:
   imports:
